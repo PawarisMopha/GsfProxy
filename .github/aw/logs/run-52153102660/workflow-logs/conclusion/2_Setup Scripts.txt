@@ -1,0 +1,50 @@
+﻿2026-12-27T18:33:51.3815512Z ##[group]Run github/gh-aw-actions/setup@77d9990c6365a3aec005be071518ac236abafce5
+2026-12-27T18:33:51.3816798Z with:
+2026-12-27T18:33:51.3817315Z   destination: /home/runner/work/_temp/gh-aw/actions
+2026-12-27T18:33:51.3817940Z   job-name: conclusion
+2026-12-27T18:33:51.3818421Z   trace-id: 671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:51.3818990Z   parent-span-id: f405da866cefc0d9
+2026-12-27T18:33:51.3819891Z   safe-output-artifact-client: false
+2026-12-27T18:33:51.3820702Z env:
+2026-12-27T18:33:51.3821136Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:33:51.3821663Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:33:51.3822169Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:33:51.3822707Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:33:51.3824120Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:33:51.3825512Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:33:51.3826057Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:33:51.3826538Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:33:51.3827079Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:33:51.3827663Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:33:51.3828723Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-27T18:33:51.3830689Z   GH_AW_JOB_RESULTS: {"activation":{"result":"failure"},"agent":{"result":"skipped"},"detection":{"result":"skipped"},"safe_outputs":{"result":"skipped"}}
+2026-12-27T18:33:51.3832175Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-27T18:33:51.3833108Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:33:51.3833642Z   GH_AW_SETUP_WORKFLOW_NAME: daily-perf-improver
+2026-12-27T18:33:51.3834917Z   GH_AW_CURRENT_WORKFLOW_REF: PawarisMopha/GsfProxy/.github/workflows/daily-perf-improver.lock.yml@refs/heads/main
+2026-12-27T18:33:51.3835913Z   GH_AW_INFO_VERSION: 1.0.115
+2026-12-27T18:33:51.3836420Z   GH_AW_INFO_AWF_VERSION: v0.29.23
+2026-12-27T18:33:51.3836947Z   GH_AW_INFO_ENGINE_ID: copilot
+2026-12-27T18:33:51.3837450Z   GH_AW_SETUP_AW_CONTEXT: 
+2026-12-27T18:33:51.3837910Z ##[endgroup]
+2026-12-27T18:33:53.8845149Z Successfully copied 842 files to /home/runner/work/_temp/gh-aw/actions
+2026-12-27T18:33:53.8947071Z ##[group]Runtime TLS inventory (not a trust-store attestation)
+2026-12-27T18:33:53.9988385Z curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10
+2026-12-27T18:33:54.4289976Z Node v24.24.0; OpenSSL 3.5.10
+2026-12-27T18:33:54.4380585Z Go: unavailable; binary build-toolchain inspection unavailable
+2026-12-27T18:33:54.4382667Z Python/certifi: not inspected by shell setup; record each client's interpreter, TLS backend and selected CA bundle separately.
+2026-12-27T18:33:54.4384555Z Container, proxy and MCP trust stores require separate image/vendor evidence.
+2026-12-27T18:33:54.4385933Z Browser updates and successful HTTPS connections do not attest CA distrust.
+2026-12-27T18:33:54.4387549Z ##[endgroup]
+2026-12-27T18:33:54.9458982Z Successfully copied 152 mcp-scripts files to /home/runner/work/_temp/gh-aw/mcp-scripts
+2026-12-27T18:33:55.2170983Z Successfully copied 198 safe-outputs files to /home/runner/work/_temp/gh-aw/safeoutputs
+2026-12-27T18:33:55.3093042Z [info] [otlp] INPUT_TRACE_ID=671000761f62078206a6f4086c7c6045 (will reuse activation trace)
+2026-12-27T18:33:55.3107146Z [info] [otlp] INPUT_PARENT_SPAN_ID=f405da866cefc0d9 (will parent setup span)
+2026-12-27T18:33:55.3118935Z [info] [otlp] no OTLP endpoints have usable credentials, skipping setup span
+2026-12-27T18:33:55.3161075Z [info] [otlp] resolved trace-id=671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:55.3167632Z [info] [otlp] trace-id=671000761f62078206a6f4086c7c6045 written to GITHUB_OUTPUT
+2026-12-27T18:33:55.3175036Z [info] [otlp] span-id=34c704d6a4923b9a written to GITHUB_OUTPUT
+2026-12-27T18:33:55.3179948Z [info] [otlp] parent-span-id=f405da866cefc0d9 written to GITHUB_OUTPUT
+2026-12-27T18:33:55.3183550Z [info] [otlp] GITHUB_AW_OTEL_TRACE_ID written to GITHUB_ENV
+2026-12-27T18:33:55.3189110Z [info] [otlp] GITHUB_AW_OTEL_PARENT_SPAN_ID written to GITHUB_ENV
+2026-12-27T18:33:55.3195806Z [info] [otlp] GITHUB_AW_OTEL_JOB_START_MS written to GITHUB_ENV

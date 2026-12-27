@@ -1,0 +1,147 @@
+﻿2026-12-27T17:57:49.0739179Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T17:57:49.0740037Z with:
+2026-12-27T17:57:49.0744939Z   github-token: ***
+2026-12-27T17:57:49.0747699Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_agent_failure.cjs'));
+await main();
+
+2026-12-27T17:57:49.0750388Z   debug: false
+2026-12-27T17:57:49.0750895Z   user-agent: actions/github-script
+2026-12-27T17:57:49.0751680Z   result-encoding: json
+2026-12-27T17:57:49.0752194Z   retries: 0
+2026-12-27T17:57:49.0752712Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T17:57:49.0753327Z env:
+2026-12-27T17:57:49.0753786Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T17:57:49.0754400Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T17:57:49.0754945Z   GH_AW_OTEL_METRICS: true
+2026-12-27T17:57:49.0755561Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T17:57:49.0757046Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52148211798,github.run_id=52148211798,gh-aw.engine.id=copilot
+2026-12-27T17:57:49.0758447Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T17:57:49.0758998Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T17:57:49.0759743Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T17:57:49.0760336Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T17:57:49.0760970Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T17:57:49.0762232Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-27T17:57:49.0763920Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-27T17:57:49.0765501Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-27T17:57:49.0766480Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T17:57:49.0770612Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T17:57:49.0771775Z   GITHUB_AW_OTEL_TRACE_ID: a33d1c58b076e493614549a048043d6c
+2026-12-27T17:57:49.0772535Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 3ee5edd626dd09d1
+2026-12-27T17:57:49.0773220Z   GITHUB_AW_OTEL_JOB_START_MS: 1798394262863
+2026-12-27T17:57:49.0773894Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-27T17:57:49.0774565Z   GH_AW_WORKFLOW_NAME: daily-perf-improver
+2026-12-27T17:57:49.0775642Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/PawarisMopha/GsfProxy/blob/main/.github/workflows/daily-perf-improver.md
+2026-12-27T17:57:49.0776901Z   GH_AW_RUN_URL: https://github.com/PawarisMopha/GsfProxy/actions/runs/52148211798
+2026-12-27T17:57:49.0777878Z   GH_AW_AGENT_CONCLUSION: failure
+2026-12-27T17:57:49.0778603Z   GH_AW_ACTIVATION_RESULT: success
+2026-12-27T17:57:49.0779483Z   GH_AW_WORKFLOW_ID: daily-perf-improver
+2026-12-27T17:57:49.0780205Z   GH_AW_ENGINE_MODEL: auto
+2026-12-27T17:57:49.0780864Z   GH_AW_ENGINE_MODEL_EFFORT: 
+2026-12-27T17:57:49.0815900Z   GH_AW_MODEL_ROUTING_STATUS: failed
+2026-12-27T17:57:49.0816632Z   GH_AW_ACTION_FAILURE_ISSUE_EXPIRES_HOURS: 0
+2026-12-27T17:57:49.0817292Z   GH_AW_ENGINE_ID: copilot
+2026-12-27T17:57:49.0817985Z   GH_AW_SECRET_VERIFICATION_RESULT: success
+2026-12-27T17:57:49.0820775Z   GH_AW_ENGINE_SECRET_FAILURE_MESSAGE: **Alternative**: If your organization has a Copilot subscription, you can avoid the need for a personal access token by adding a top-level `permissions` block to your workflow file. This enables Copilot inference through the org using the built-in GitHub Actions token.
+
+```yaml
+permissions:
+  copilot-requests: write
+```
+
+See: https://github.github.com/gh-aw/reference/engines/#github-copilot-default
+2026-12-27T17:57:49.0823775Z   GH_AW_CHECKOUT_PR_SUCCESS: true
+2026-12-27T17:57:49.0825838Z   GH_AW_CHECKOUT_PR_INVALIDATED: false
+2026-12-27T17:57:49.0826504Z   GH_AW_AI_CREDITS_RATE_LIMIT_ERROR: false
+2026-12-27T17:57:49.0827124Z   GH_AW_UNKNOWN_MODEL_AI_CREDITS: false
+2026-12-27T17:57:49.0827701Z   GH_AW_AIC: 
+2026-12-27T17:57:49.0828182Z   GH_AW_THREAT_DETECTION_AIC: 
+2026-12-27T17:57:49.0828743Z   GH_AW_DETECTION_JOB_RESULT: success
+2026-12-27T17:57:49.0829329Z   GH_AW_DETECTION_ACCEPTED: false
+2026-12-27T17:57:49.0829913Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-27T17:57:49.0830506Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-27T17:57:49.0831105Z   GH_AW_DETECTION_MODELS: []
+2026-12-27T17:57:49.0832481Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-27T17:57:49.0833141Z   GH_AW_RUN_DETECTION: true
+2026-12-27T17:57:49.0833676Z   GH_AW_MAX_AI_CREDITS: 1000
+2026-12-27T17:57:49.0834263Z   GH_AW_DEFAULT_CHECKOUT_USES_TRIGGER_REF: true
+2026-12-27T17:57:49.0834925Z   GH_AW_INFERENCE_ACCESS_ERROR: false
+2026-12-27T17:57:49.0835510Z   GH_AW_MCP_POLICY_ERROR: false
+2026-12-27T17:57:49.0836092Z   GH_AW_AGENTIC_ENGINE_TIMEOUT: false
+2026-12-27T17:57:49.0902714Z   GH_AW_MODEL_NOT_SUPPORTED_ERROR: false
+2026-12-27T17:57:49.0903508Z   GH_AW_MODEL_ENDPOINT_MISMATCH_ERROR: false
+2026-12-27T17:57:49.0904159Z   GH_AW_HTTP_400_RESPONSE_ERROR: false
+2026-12-27T17:57:49.0904770Z   GH_AW_MAX_CACHE_MISSES_EXCEEDED: false
+2026-12-27T17:57:49.0905377Z   GH_AW_MISSING_MODEL_PRICING_ERROR: false
+2026-12-27T17:57:49.0906355Z   GH_AW_MISSING_MODEL_PRICING_MODEL_NAME: 
+2026-12-27T17:57:49.0906975Z   GH_AW_SHELL_EXPANSION_GUARD_REJECTED: false
+2026-12-27T17:57:49.0908291Z   GH_AW_ENGINE_API_HOSTS: api.enterprise.githubcopilot.com,api.githubcopilot.com,api.business.githubcopilot.com,api.individual.githubcopilot.com
+2026-12-27T17:57:49.0909581Z   GH_AW_LOCKDOWN_CHECK_FAILED: false
+2026-12-27T17:57:49.0910173Z   GH_AW_OAUTH_TOKEN_CHECK_FAILED: false
+2026-12-27T17:57:49.0910759Z   GH_AW_STALE_LOCK_FILE_FAILED: false
+2026-12-27T17:57:49.0911595Z   GH_AW_DAILY_AI_CREDITS_EXCEEDED: false
+2026-12-27T17:57:49.0912262Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_STATUS: skipped
+2026-12-27T17:57:49.0912928Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_ERROR: 
+2026-12-27T17:57:49.0913525Z   GH_AW_DAILY_AI_CREDITS_TOTAL: 
+2026-12-27T17:57:49.0914091Z   GH_AW_DAILY_AI_CREDITS_ESTIMATED: 
+2026-12-27T17:57:49.0914661Z   GH_AW_DAILY_AI_CREDITS_THRESHOLD: 
+2026-12-27T17:57:49.0915268Z   GH_AW_DAILY_AI_CREDITS_CONTINUE_ON_ERROR: false
+2026-12-27T17:57:49.0915906Z   GH_AW_GROUP_REPORTS: false
+2026-12-27T17:57:49.0916448Z   GH_AW_FAILURE_REPORT_AS_ISSUE: true
+2026-12-27T17:57:49.0917046Z   GH_AW_MISSING_TOOL_REPORT_AS_FAILURE: true
+2026-12-27T17:57:49.0917665Z   GH_AW_MISSING_DATA_REPORT_AS_FAILURE: true
+2026-12-27T17:57:49.0918253Z   GH_AW_TIMEOUT_MINUTES: 20
+2026-12-27T17:57:49.0918773Z ##[endgroup]
+2026-12-27T17:57:49.3775326Z [ai-credits] aiCredits source=none GH_AW_AIC=(unset)
+2026-12-27T17:57:49.3782310Z [ai-credits] maxAICredits source=awf_config value=1000
+2026-12-27T17:57:49.3785633Z [ai-credits] rateLimitSignal source=none
+2026-12-27T17:57:49.3802479Z Agent conclusion: failure
+2026-12-27T17:57:49.3805767Z Workflow name: daily-perf-improver
+2026-12-27T17:57:49.3808787Z Workflow ID: daily-perf-improver
+2026-12-27T17:57:49.3812094Z Secret verification result: success
+2026-12-27T17:57:49.3815006Z Engine secret failure message: (set)
+2026-12-27T17:57:49.3817887Z Assignment error count: 0
+2026-12-27T17:57:49.3822889Z Assign copilot failure count: 0
+2026-12-27T17:57:49.3826431Z Skill install failure count: 0
+2026-12-27T17:57:49.3829425Z Create discussion error count: 0
+2026-12-27T17:57:49.3832778Z Code push failure count: 0
+2026-12-27T17:57:49.3835742Z Checkout PR success: true
+2026-12-27T17:57:49.3838638Z AI credits: (none)
+2026-12-27T17:57:49.3841866Z Configured max AI credits: 1000
+2026-12-27T17:57:49.3844832Z AI credits rate-limit error: false
+2026-12-27T17:57:49.3846374Z Max AI credits exceeded (harness budget abort): false
+2026-12-27T17:57:49.3847901Z Daily workflow AIC guardrail exceeded: false
+2026-12-27T17:57:49.3849353Z Daily workflow AIC guardrail status: skipped; error detail: (none)
+2026-12-27T17:57:49.3851661Z Daily workflow AIC guardrail continue-on-error (warning mode): false
+2026-12-27T17:57:49.3853201Z Inference access error: false
+2026-12-27T17:57:49.3855300Z MCP policy error: false
+2026-12-27T17:57:49.3856659Z Agentic engine timeout: false
+2026-12-27T17:57:49.3857933Z Model not supported error: false
+2026-12-27T17:57:49.3859169Z HTTP 400 response error: false
+2026-12-27T17:57:49.3860406Z Unknown model AI credits error: false
+2026-12-27T17:57:49.3862042Z Unknown model AI credits sources (audit/output): false/false
+2026-12-27T17:57:49.3873498Z Missing model pricing error: false (model: (unknown))
+2026-12-27T17:57:49.3874298Z Shell expansion guard rejected: false
+2026-12-27T17:57:49.3874940Z Push repo-memory result: 
+2026-12-27T17:57:49.3875719Z App token minting failed (safe_outputs/conclusion/activation): false/false/false
+2026-12-27T17:57:49.3876564Z Lockdown check failed: false
+2026-12-27T17:57:49.3877140Z OAuth token check failed: false
+2026-12-27T17:57:49.3877748Z Stale lock file check failed: false
+2026-12-27T17:57:49.3878345Z Cache memory enabled: false
+2026-12-27T17:57:49.3878961Z Cache memory restored (from restore outputs): false
+2026-12-27T17:57:49.3879657Z Missing tool report-as-failure: true
+2026-12-27T17:57:49.3880275Z Missing data report-as-failure: true
+2026-12-27T17:57:49.3880877Z Agent output content length: 1307
+2026-12-27T17:57:49.3884350Z Agent emitted 1 report_incomplete signal(s) - activating failure handling
+2026-12-27T17:57:49.8893131Z ##[error]The workflow recorded a report_incomplete signal; task completion was not confirmed. A successful agent job does not confirm task completion. Collector classification: engine_driver_failure. Check the conclusion job summary for runtime evidence, if available. Inspect agent_output.json in the agent artifact or run gh aw audit 52148211798 for runtime evidence.
+2026-12-27T17:57:50.0672396Z Searching for pull request from branch: main
+2026-12-27T17:57:50.2483310Z No pull request found for branch: main
+2026-12-27T17:57:50.2492483Z Parent issue creation is disabled (group-reports: false)
+2026-12-27T17:57:50.2497218Z Checking for existing issue with precise failure metadata for title: "[aw] daily-perf-improver: had a request rejected"
+2026-12-27T17:57:50.7805452Z Found existing issue #3: https://github.com/PawarisMopha/GsfProxy/issues/3
+2026-12-27T17:57:50.7897523Z Generating failure comment footer with aiCredits context: (none)
+2026-12-27T17:57:51.6408299Z ✓ Updated recurring failure issue #3
+2026-12-27T17:57:51.9501180Z Cascade check: 4 failure issue(s) in the last 60 min (threshold: 10) — no cascade

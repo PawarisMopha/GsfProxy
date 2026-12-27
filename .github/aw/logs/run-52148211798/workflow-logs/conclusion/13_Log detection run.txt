@@ -1,0 +1,53 @@
+﻿2026-12-27T17:57:47.1205654Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T17:57:47.1206519Z with:
+2026-12-27T17:57:47.1210414Z   github-token: ***
+2026-12-27T17:57:47.1212792Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_detection_runs.cjs'));
+await main();
+
+2026-12-27T17:57:47.1214968Z   debug: false
+2026-12-27T17:57:47.1215460Z   user-agent: actions/github-script
+2026-12-27T17:57:47.1216044Z   result-encoding: json
+2026-12-27T17:57:47.1216546Z   retries: 0
+2026-12-27T17:57:47.1217071Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T17:57:47.1217706Z env:
+2026-12-27T17:57:47.1218174Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T17:57:47.1218737Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T17:57:47.1219276Z   GH_AW_OTEL_METRICS: true
+2026-12-27T17:57:47.1219891Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T17:57:47.1369936Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52148211798,github.run_id=52148211798,gh-aw.engine.id=copilot
+2026-12-27T17:57:47.1372839Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T17:57:47.1373433Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T17:57:47.1373977Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T17:57:47.1374578Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T17:57:47.1375222Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T17:57:47.1376344Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-27T17:57:47.1378131Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-27T17:57:47.1379749Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-27T17:57:47.1380736Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T17:57:47.1381684Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T17:57:47.1382577Z   GITHUB_AW_OTEL_TRACE_ID: a33d1c58b076e493614549a048043d6c
+2026-12-27T17:57:47.1383317Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 3ee5edd626dd09d1
+2026-12-27T17:57:47.1383969Z   GITHUB_AW_OTEL_JOB_START_MS: 1798394262863
+2026-12-27T17:57:47.1384635Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-27T17:57:47.1385301Z   GH_AW_WORKFLOW_NAME: daily-perf-improver
+2026-12-27T17:57:47.1386375Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/PawarisMopha/GsfProxy/blob/main/.github/workflows/daily-perf-improver.md
+2026-12-27T17:57:47.1387610Z   GH_AW_RUN_URL: https://github.com/PawarisMopha/GsfProxy/actions/runs/52148211798
+2026-12-27T17:57:47.1388430Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-27T17:57:47.1389019Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-27T17:57:47.1389618Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-27T17:57:47.1390175Z   GH_AW_DETECTION_MODELS: []
+2026-12-27T17:57:47.1390746Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-27T17:57:47.1391532Z   GH_AW_RUN_DETECTION: true
+2026-12-27T17:57:47.1392058Z ##[endgroup]
+2026-12-27T17:57:47.3147347Z Detection conclusion: warning
+2026-12-27T17:57:47.3154756Z Detection category: detector_execution_failure
+2026-12-27T17:57:47.3161030Z Workflow name: daily-perf-improver
+2026-12-27T17:57:47.3166378Z Run URL: https://github.com/PawarisMopha/GsfProxy/actions/runs/52148211798
+2026-12-27T17:57:47.3169815Z Detection problem detected (warning), posting to tracking issue
+2026-12-27T17:57:47.3364665Z Searching for detection runs issue: "[aw] Detection Runs"
+2026-12-27T17:57:47.8474348Z Found existing detection runs issue #2: https://github.com/PawarisMopha/GsfProxy/issues/2
+2026-12-27T17:57:48.4442825Z ✓ Posted detection run comment to issue #2

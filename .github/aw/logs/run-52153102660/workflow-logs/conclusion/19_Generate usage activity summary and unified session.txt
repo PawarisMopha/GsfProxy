@@ -1,0 +1,220 @@
+﻿2026-12-27T18:34:00.6590419Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T18:34:00.6591692Z with:
+2026-12-27T18:34:00.6596857Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'generate_usage_artifacts.cjs'));
+await main();
+
+2026-12-27T18:34:00.6608820Z   github-token: ***
+2026-12-27T18:34:00.6610472Z   debug: false
+2026-12-27T18:34:00.6611068Z   user-agent: actions/github-script
+2026-12-27T18:34:00.6611811Z   result-encoding: json
+2026-12-27T18:34:00.6612398Z   retries: 0
+2026-12-27T18:34:00.6612986Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T18:34:00.6613808Z env:
+2026-12-27T18:34:00.6614280Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:34:00.6614979Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:34:00.6615660Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:34:00.6616420Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:34:00.6619025Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:34:00.6621811Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:34:00.6622488Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:34:00.6624288Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:34:00.6625466Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:34:00.6626351Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:34:00.6628230Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-27T18:34:00.6631555Z   GH_AW_JOB_RESULTS: {"activation":{"result":"failure"},"agent":{"result":"skipped"},"detection":{"result":"skipped"},"safe_outputs":{"result":"skipped"}}
+2026-12-27T18:34:00.6634316Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-27T18:34:00.6635935Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:34:00.6636985Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T18:34:00.6640006Z   GITHUB_AW_OTEL_TRACE_ID: 671000761f62078206a6f4086c7c6045
+2026-12-27T18:34:00.6641081Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 34c704d6a4923b9a
+2026-12-27T18:34:00.6641986Z   GITHUB_AW_OTEL_JOB_START_MS: 1798396435319
+2026-12-27T18:34:00.6642892Z   GH_AW_GRADER_MANIFEST_0: {"version":2,"graders":[]}
+2026-12-27T18:34:00.6643795Z   GH_AW_GRADER_MANIFEST_CHUNKS: 1
+2026-12-27T18:34:00.6644522Z   GH_AW_DETECTION_JOB_RESULT: skipped
+2026-12-27T18:34:00.6645265Z   GH_AW_DETECTION_CONCLUSION: 
+2026-12-27T18:34:00.6645927Z   GH_AW_DETECTION_REASON: 
+2026-12-27T18:34:00.6646537Z   GH_AW_JOB_DURATIONS: 
+2026-12-27T18:34:00.6647230Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_STATUS: skipped
+2026-12-27T18:34:00.6648120Z   GH_AW_DAILY_AI_CREDITS_EXCEEDED: false
+2026-12-27T18:34:00.6648936Z   GH_AW_DAILY_AI_CREDITS_TOTAL: 
+2026-12-27T18:34:00.6649815Z   GH_AW_DAILY_AI_CREDITS_ESTIMATED: 
+2026-12-27T18:34:00.6650570Z   GH_AW_DAILY_AI_CREDITS_THRESHOLD: 
+2026-12-27T18:34:00.6651262Z ##[endgroup]
+2026-12-27T18:34:00.8566755Z safe-output-items manifest not found at /tmp/gh-aw/safe-output-items.jsonl — safe-outputs-items artifact may not have been downloaded
+2026-12-27T18:34:00.8829209Z /tmp/gh-aw/usage/activity/summary.json
+2026-12-27T18:34:01.3868912Z === Unified session ===
+2026-12-27T18:34:01.3870501Z File format version: 1
+2026-12-27T18:34:01.3872325Z Records: 53 (collector=3, workflow=6, otel=1, github_api=39, detection=1, guardrail=1, grader=2)
+2026-12-27T18:34:01.3873628Z 
+2026-12-27T18:34:01.3875862Z Chronological trace (user prompts omitted; untimed observations follow):
+2026-12-27T18:34:01.3914706Z 
+2026-12-27T18:34:01.3915354Z [1] collector/conclusion session.format version=1 [file metadata]
+2026-12-27T18:34:01.3916451Z   path=usage/aw_session.jsonl
+2026-12-27T18:34:01.3917218Z 
+2026-12-27T18:34:01.3925446Z [2] workflow/activation workflow.info engineId=copilot model=auto requestedModel=auto triggerType=workflow_dispatch cliVersion=v1.4.8 awfVersion=v0.29.23 mcpgVersion= agentVersion=1.0.115 workflow=daily-perf-improver workflowId=PawarisMopha/GsfProxy/.github/workflows/daily-perf-improver.lock.yml@refs/heads/main workflowCallId=52153102660-1:PawarisMopha/GsfProxy/.github/workflows/daily-perf-improver.lock.yml@refs/heads/main callerWorkflowRef=PawarisMopha/GsfProxy/.github/workflows/daily-perf-improver.lock.yml@refs/heads/main repository=PawarisMopha/GsfProxy runId=52153102660 runAttempt=1 ref=refs/heads/main sha=9f5d80bde1e494f870f6062914be7e713acd05d5 actor=PawarisMopha targetRepo= +0s
+2026-12-27T18:34:01.3964441Z   path=aw_info.json
+2026-12-27T18:34:01.3964828Z 
+2026-12-27T18:34:01.3965424Z [3] workflow/activation model.config [extension payload omitted] [untimed]
+2026-12-27T18:34:01.3966544Z   path=aw_info.json
+2026-12-27T18:34:01.3966884Z 
+2026-12-27T18:34:01.3968486Z [4] otel/agent otel.span name=gh-aw.conclusion.setup traceId=671000761f62078206a6f4086c7c6045 spanId=34c704d6a4923b9a parentSpanId=f405da866cefc0d9 code=1 +16.179s
+2026-12-27T18:34:01.3970812Z   path=otel.jsonl
+2026-12-27T18:34:01.3971150Z 
+2026-12-27T18:34:01.3972716Z [5] github_api/workflow github_api.rate_limit source=response_headers operation=actions.listJobsForWorkflowRun resource=core remaining=4999 limit=5000 +6.617s
+2026-12-27T18:34:01.3974844Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.3975295Z 
+2026-12-27T18:34:01.3976785Z [6] github_api/workflow github_api.rate_limit source=response_headers operation=search.issuesAndPullRequests resource=search remaining=29 limit=30 +0.22s
+2026-12-27T18:34:01.3978841Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.3979759Z 
+2026-12-27T18:34:01.3981158Z [7] github_api/workflow github_api.rate_limit source=response_headers operation=issues.listForRepo resource=core remaining=4998 limit=5000 +0.392s
+2026-12-27T18:34:01.3983104Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.3983564Z 
+2026-12-27T18:34:01.3985048Z [8] github_api/workflow github_api.rate_limit source=response_headers operation=search.issuesAndPullRequests resource=search remaining=28 limit=30 +0.191s
+2026-12-27T18:34:01.3987132Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.3987574Z 
+2026-12-27T18:34:01.3988882Z [9] github_api/workflow github_api.rate_limit source=response_headers operation=issues.create resource=core remaining=4999 limit=5000 +0.565s
+2026-12-27T18:34:01.3990942Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.3991398Z 
+2026-12-27T18:34:01.3992927Z [10] github_api/workflow github_api.rate_limit source=response_headers operation=search.issuesAndPullRequests resource=search remaining=27 limit=30 +0.202s
+2026-12-27T18:34:01.3994988Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.3995432Z 
+2026-12-27T18:34:01.3996730Z [11] github_api/workflow github_api.rate_limit source=response_headers operation=rateLimit.get resource=core remaining=4999 limit=5000 +0.433s
+2026-12-27T18:34:01.3998609Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.3999048Z 
+2026-12-27T18:34:01.4144239Z [12] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=core remaining=4999 limit=5000 +0s
+2026-12-27T18:34:01.4146331Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4146806Z 
+2026-12-27T18:34:01.4148160Z [13] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=search remaining=27 limit=30 +0s
+2026-12-27T18:34:01.4150266Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4150978Z 
+2026-12-27T18:34:01.4152389Z [14] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=graphql remaining=5000 limit=5000 +0s
+2026-12-27T18:34:01.4154338Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4154793Z 
+2026-12-27T18:34:01.4187302Z [15] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=integration_manifest remaining=5000 limit=5000 +0s
+2026-12-27T18:34:01.4189975Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4190437Z 
+2026-12-27T18:34:01.4191874Z [16] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=source_import remaining=100 limit=100 +0s
+2026-12-27T18:34:01.4193885Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4194330Z 
+2026-12-27T18:34:01.4195814Z [17] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=code_scanning_autofix remaining=10 limit=10 +0s
+2026-12-27T18:34:01.4197857Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4198299Z 
+2026-12-27T18:34:01.4200176Z [18] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=actions_runner_registration remaining=10000 limit=10000 +0s
+2026-12-27T18:34:01.4202360Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4202807Z 
+2026-12-27T18:34:01.4204172Z [19] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=scim remaining=15000 limit=15000 +0s
+2026-12-27T18:34:01.4206099Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4206551Z 
+2026-12-27T18:34:01.4208061Z [20] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=dependency_snapshots remaining=100 limit=100 +0s
+2026-12-27T18:34:01.4210266Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4210727Z 
+2026-12-27T18:34:01.4212179Z [21] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=dependency_sbom remaining=100 limit=100 +0s
+2026-12-27T18:34:01.4214196Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4214634Z 
+2026-12-27T18:34:01.4216028Z [22] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=audit_log remaining=1750 limit=1750 +0s
+2026-12-27T18:34:01.4217990Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4247322Z 
+2026-12-27T18:34:01.4248956Z [23] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=audit_log_streaming remaining=15 limit=15 +0s
+2026-12-27T18:34:01.4251308Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4251768Z 
+2026-12-27T18:34:01.4253209Z [24] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=code_search remaining=10 limit=10 +0s
+2026-12-27T18:34:01.4255174Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4255652Z 
+2026-12-27T18:34:01.4257210Z [25] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=copilot_usage_records remaining=1750 limit=1750 +0s
+2026-12-27T18:34:01.4259490Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4259952Z 
+2026-12-27T18:34:01.4261567Z [26] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=enterprise_token_inventory remaining=1750 limit=1750 +0s
+2026-12-27T18:34:01.4263765Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4264213Z 
+2026-12-27T18:34:01.4265527Z [27] github_api/workflow github_api.rate_limit source=response_headers operation=rateLimit.get resource=core remaining=4999 limit=5000 +0.153s
+2026-12-27T18:34:01.4267415Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4267868Z 
+2026-12-27T18:34:01.4269472Z [28] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=core remaining=4999 limit=5000 +0s
+2026-12-27T18:34:01.4271776Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4272252Z 
+2026-12-27T18:34:01.4273607Z [29] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=search remaining=27 limit=30 +0s
+2026-12-27T18:34:01.4275550Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4276022Z 
+2026-12-27T18:34:01.4277429Z [30] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=graphql remaining=5000 limit=5000 +0s
+2026-12-27T18:34:01.4370123Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4370667Z 
+2026-12-27T18:34:01.4372265Z [31] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=integration_manifest remaining=5000 limit=5000 +0s
+2026-12-27T18:34:01.4374388Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4374850Z 
+2026-12-27T18:34:01.4376285Z [32] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=source_import remaining=100 limit=100 +0s
+2026-12-27T18:34:01.4378278Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4378726Z 
+2026-12-27T18:34:01.4380401Z [33] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=code_scanning_autofix remaining=10 limit=10 +0s
+2026-12-27T18:34:01.4383542Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4384030Z 
+2026-12-27T18:34:01.4385659Z [34] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=actions_runner_registration remaining=10000 limit=10000 +0s
+2026-12-27T18:34:01.4387839Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4388289Z 
+2026-12-27T18:34:01.4389869Z [35] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=scim remaining=15000 limit=15000 +0s
+2026-12-27T18:34:01.4391791Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4392255Z 
+2026-12-27T18:34:01.4393765Z [36] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=dependency_snapshots remaining=100 limit=100 +0s
+2026-12-27T18:34:01.4395865Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4396324Z 
+2026-12-27T18:34:01.4397781Z [37] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=dependency_sbom remaining=100 limit=100 +0s
+2026-12-27T18:34:01.4440627Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4441173Z 
+2026-12-27T18:34:01.4442614Z [38] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=audit_log remaining=1750 limit=1750 +0s
+2026-12-27T18:34:01.4444581Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4445026Z 
+2026-12-27T18:34:01.4446496Z [39] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=audit_log_streaming remaining=15 limit=15 +0s
+2026-12-27T18:34:01.4448546Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4449007Z 
+2026-12-27T18:34:01.4450580Z [40] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=code_search remaining=10 limit=10 +0s
+2026-12-27T18:34:01.4452519Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4452971Z 
+2026-12-27T18:34:01.4454506Z [41] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=copilot_usage_records remaining=1750 limit=1750 +0s
+2026-12-27T18:34:01.4456592Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4457038Z 
+2026-12-27T18:34:01.4458635Z [42] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=enterprise_token_inventory remaining=1750 limit=1750 +0s
+2026-12-27T18:34:01.4460928Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4461371Z 
+2026-12-27T18:34:01.4462971Z [43] github_api/workflow github_api.rate_limit source=response_headers operation=actions.listJobsForWorkflowRunAttempt resource=core remaining=4998 limit=5000 +0.74s
+2026-12-27T18:34:01.4465380Z   path=github_rate_limits.jsonl
+2026-12-27T18:34:01.4465819Z 
+2026-12-27T18:34:01.4466550Z [44] detection/detection detection.result jobResult=skipped conclusion= reason= [untimed]
+2026-12-27T18:34:01.4467891Z   path=usage/detection/detection_result.json
+2026-12-27T18:34:01.4468562Z 
+2026-12-27T18:34:01.4591501Z [45] guardrail/activation guardrail.daily_aic status=skipped exceeded=false [untimed]
+2026-12-27T18:34:01.4593173Z   path=usage/aw_session.jsonl
+2026-12-27T18:34:01.4593633Z 
+2026-12-27T18:34:01.4594519Z [46] workflow/conclusion workflow.job_result jobId=activation result=failure durationMs=22000 [untimed]
+2026-12-27T18:34:01.4595950Z   path=usage/aw_session.jsonl
+2026-12-27T18:34:01.4596387Z 
+2026-12-27T18:34:01.4597024Z [47] workflow/conclusion workflow.job_result jobId=agent result=skipped [untimed]
+2026-12-27T18:34:01.4598216Z   path=usage/aw_session.jsonl
+2026-12-27T18:34:01.4598672Z 
+2026-12-27T18:34:01.4599622Z [48] workflow/conclusion workflow.job_result jobId=detection result=skipped [untimed]
+2026-12-27T18:34:01.4600874Z   path=usage/aw_session.jsonl
+2026-12-27T18:34:01.4601311Z 
+2026-12-27T18:34:01.4602011Z [49] workflow/conclusion workflow.job_result jobId=safe_outputs result=skipped [untimed]
+2026-12-27T18:34:01.4603270Z   path=usage/aw_session.jsonl
+2026-12-27T18:34:01.4603701Z 
+2026-12-27T18:34:01.4604381Z [50] collector/conclusion model.baseline_estimate [extension payload omitted] [untimed]
+2026-12-27T18:34:01.4605630Z   path=usage/aw_session.jsonl
+2026-12-27T18:34:01.4606049Z 
+2026-12-27T18:34:01.4607735Z [51] collector/conclusion session.collection sources=8 warnings=0 untimedEvents=9 absentComponents=[   "agent",   "mcp",   "firewall",   "safe_output",   "experiment",   "eval" ] [untimed]
+2026-12-27T18:34:01.4642519Z   path=usage/aw_session.jsonl
+2026-12-27T18:34:01.4643037Z 
+2026-12-27T18:34:01.4643443Z [52] grader/conclusion grader.manifest graders=10 [untimed]
+2026-12-27T18:34:01.4644449Z   path=usage/graders/grader_manifest.json
+2026-12-27T18:34:01.4645013Z 
+2026-12-27T18:34:01.4662534Z [53] grader/conclusion grader.result results=[id=tool-success-rate value=1 unit=ratio passed=true status=pass; id=tool-failure-count value=0 unit=count passed=true status=pass; id=retries value=0 unit=count passed=true status=pass; id=loops value=0 unit=count passed=true status=pass; id=trajectory-efficiency value=1 unit=ratio passed=null status=pass; id=execution-step-count value=null unit=count passed=null status=unavailable; id=execution-duration value=null unit=ms passed=null status=unavailable; id=working-set-rebuild-factor value=null unit=factor passed=null status=unavailable; id=context-growth value=null unit=factor passed=null status=unavailable; id=artifact-production value=0 unit=count passed=null status=pass] [untimed]
+2026-12-27T18:34:01.4671421Z   path=usage/graders/grader_results.json
+2026-12-27T18:34:01.4840217Z /tmp/gh-aw/usage/activity/summary.json
+2026-12-27T18:34:01.4843239Z /tmp/gh-aw/usage/aw_info.json
+2026-12-27T18:34:01.4844609Z /tmp/gh-aw/usage/aw_session.jsonl
+2026-12-27T18:34:01.4847664Z /tmp/gh-aw/usage/detection/detection_result.json
+2026-12-27T18:34:01.4851397Z /tmp/gh-aw/usage/detection/token_usage.jsonl
+2026-12-27T18:34:01.4853507Z /tmp/gh-aw/usage/github_rate_limits.jsonl
+2026-12-27T18:34:01.4855095Z /tmp/gh-aw/usage/graders/grader_manifest.json
+2026-12-27T18:34:01.4857119Z /tmp/gh-aw/usage/graders/grader_results.json

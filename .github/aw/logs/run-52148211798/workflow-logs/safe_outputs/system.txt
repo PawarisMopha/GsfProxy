@@ -1,0 +1,9 @@
+2026-12-27T17:56:57.2790000Z Job is about to start running on the hosted runner: GitHub Actions 1000020302
+2026-12-27T17:56:57.2780000Z Job is waiting for a hosted runner to come online.
+2026-12-27T17:56:57.2780000Z Evaluating safe_outputs.if
+2026-12-27T17:56:57.2780000Z Evaluating: ((!cancelled()) && (needs.agent.result != 'skipped') && (needs.detection.result == 'success'))
+2026-12-27T17:56:57.2780000Z Expanded: (!false && ('failure' != 'skipped') && ('success' == 'success'))
+2026-12-27T17:56:57.2780000Z Result: true
+2026-12-27T17:56:57.2780000Z Requested labels: ubuntu-slim
+2026-12-27T17:56:57.2780000Z Job defined at: PawarisMopha/GsfProxy/.github/workflows/daily-perf-improver.lock.yml@refs/heads/main
+2026-12-27T17:56:57.2780000Z Waiting for a runner to pick up this job...

@@ -1,0 +1,25 @@
+﻿2026-12-27T18:33:56.9682970Z ##[group]Run test ! -L /tmp/gh-aw
+2026-12-27T18:33:56.9683653Z [36;1mtest ! -L /tmp/gh-aw[0m
+2026-12-27T18:33:56.9684210Z [36;1mrm -rf -- /tmp/gh-aw/azure-broker[0m
+2026-12-27T18:33:56.9684994Z [36;1mtest ! -e /tmp/gh-aw/azure-broker && test ! -L /tmp/gh-aw/azure-broker[0m
+2026-12-27T18:33:56.9693639Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-27T18:33:56.9694320Z env:
+2026-12-27T18:33:56.9694760Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:33:56.9695295Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:33:56.9695814Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:33:56.9696368Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:33:56.9697821Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:33:56.9699575Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:33:56.9700153Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:33:56.9700709Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:33:56.9701306Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:33:56.9701924Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:33:56.9703003Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-27T18:33:56.9704694Z   GH_AW_JOB_RESULTS: {"activation":{"result":"failure"},"agent":{"result":"skipped"},"detection":{"result":"skipped"},"safe_outputs":{"result":"skipped"}}
+2026-12-27T18:33:56.9706196Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-27T18:33:56.9707143Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:33:56.9707859Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T18:33:56.9708879Z   GITHUB_AW_OTEL_TRACE_ID: 671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:56.9709816Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 34c704d6a4923b9a
+2026-12-27T18:33:56.9710469Z   GITHUB_AW_OTEL_JOB_START_MS: 1798396435319
+2026-12-27T18:33:56.9711025Z ##[endgroup]

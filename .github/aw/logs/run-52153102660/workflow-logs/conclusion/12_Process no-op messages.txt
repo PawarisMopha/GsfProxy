@@ -1,0 +1,52 @@
+﻿2026-12-27T18:33:57.0350405Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T18:33:57.0351281Z with:
+2026-12-27T18:33:57.0354932Z   github-token: ***
+2026-12-27T18:33:57.0356972Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_noop_message.cjs'));
+await main();
+
+2026-12-27T18:33:57.0359106Z   debug: false
+2026-12-27T18:33:57.0359846Z   user-agent: actions/github-script
+2026-12-27T18:33:57.0360655Z   result-encoding: json
+2026-12-27T18:33:57.0361124Z   retries: 0
+2026-12-27T18:33:57.0361595Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T18:33:57.0362184Z env:
+2026-12-27T18:33:57.0362597Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:33:57.0363117Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:33:57.0363613Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:33:57.0364187Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:33:57.0365606Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:33:57.0367003Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:33:57.0367556Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:33:57.0368051Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:33:57.0368597Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:33:57.0369198Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:33:57.0370497Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-27T18:33:57.0373465Z   GH_AW_JOB_RESULTS: {"activation":{"result":"failure"},"agent":{"result":"skipped"},"detection":{"result":"skipped"},"safe_outputs":{"result":"skipped"}}
+2026-12-27T18:33:57.0375904Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-27T18:33:57.0376916Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:33:57.0377634Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T18:33:57.0378503Z   GITHUB_AW_OTEL_TRACE_ID: 671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:57.0379212Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 34c704d6a4923b9a
+2026-12-27T18:33:57.0380067Z   GITHUB_AW_OTEL_JOB_START_MS: 1798396435319
+2026-12-27T18:33:57.0380655Z   GH_AW_AGENT_OUTPUT: 
+2026-12-27T18:33:57.0381108Z   GH_AW_NOOP_MAX: 2
+2026-12-27T18:33:57.0381594Z   GH_AW_WORKFLOW_NAME: daily-perf-improver
+2026-12-27T18:33:57.0382657Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/PawarisMopha/GsfProxy/blob/main/.github/workflows/daily-perf-improver.md
+2026-12-27T18:33:57.0383774Z   GH_AW_ENGINE_ID: copilot
+2026-12-27T18:33:57.0384259Z   GH_AW_ENGINE_MODEL: 
+2026-12-27T18:33:57.0384729Z   GH_AW_ENGINE_MODEL_EFFORT: 
+2026-12-27T18:33:57.0385240Z   GH_AW_MODEL_ROUTING_STATUS: 
+2026-12-27T18:33:57.0387734Z   GH_AW_RUN_URL: https://github.com/PawarisMopha/GsfProxy/actions/runs/52153102660
+2026-12-27T18:33:57.0388580Z   GH_AW_AGENT_CONCLUSION: skipped
+2026-12-27T18:33:57.0389125Z   GH_AW_NOOP_REPORT_AS_ISSUE: false
+2026-12-27T18:33:57.0389852Z   GH_AW_AIC: 
+2026-12-27T18:33:57.0390283Z   GH_AW_THREAT_DETECTION_AIC: 
+2026-12-27T18:33:57.0390801Z   GH_AW_AMBIENT_CONTEXT: 
+2026-12-27T18:33:57.0391302Z   GH_AW_WORKFLOW_ID: daily-perf-improver
+2026-12-27T18:33:57.0391853Z ##[endgroup]
+2026-12-27T18:33:57.2454040Z No GH_AW_AGENT_OUTPUT environment variable found
+2026-12-27T18:33:57.2458661Z Could not load agent output, skipping

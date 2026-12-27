@@ -1,0 +1,474 @@
+﻿2026-12-27T18:33:24.8384443Z Current runner version: '2.338.2'
+2026-12-27T18:33:24.8410864Z ##[group]Runner Image Provisioner
+2026-12-27T18:33:24.8411879Z Hosted Compute Agent
+2026-12-27T18:33:24.8412484Z Version: 20261207.648
+2026-12-27T18:33:24.8413139Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-27T18:33:24.8413851Z Build Date: 2026-12-07T12:11:09Z
+2026-12-27T18:33:24.8414528Z Worker ID: {278cbc69-4be4-45cf-9ea4-3b2eb451cd66}
+2026-12-27T18:33:24.8415259Z Region: westus3
+2026-12-27T18:33:24.8415776Z Cloud: Azure
+2026-12-27T18:33:24.8416315Z ##[endgroup]
+2026-12-27T18:33:24.8417745Z ##[group]VM Image
+2026-12-27T18:33:24.8418844Z - OS: Linux (x64)
+2026-12-27T18:33:24.8419541Z - Source: Docker
+2026-12-27T18:33:24.8420085Z - Name: ubuntu:24.04
+2026-12-27T18:33:24.8420667Z - Version: 20261213.83.1
+2026-12-27T18:33:24.8421246Z ##[endgroup]
+2026-12-27T18:33:24.8422530Z ##[group]GITHUB_TOKEN Permissions
+2026-12-27T18:33:24.8424496Z Actions: read
+2026-12-27T18:33:24.8425102Z Contents: read
+2026-12-27T18:33:24.8425906Z Issues: write
+2026-12-27T18:33:24.8426554Z Metadata: read
+2026-12-27T18:33:24.8427096Z ##[endgroup]
+2026-12-27T18:33:24.8429832Z Secret source: Actions
+2026-12-27T18:33:24.8431112Z Cache mode: write
+2026-12-27T18:33:24.8431804Z Prepare workflow directory
+2026-12-27T18:33:24.9879997Z Prepare all required actions
+2026-12-27T18:33:24.9955758Z Getting action download info
+2026-12-27T18:33:25.5460315Z Download action repository 'github/gh-aw-actions@77d9990c6365a3aec005be071518ac236abafce5' (SHA:77d9990c6365a3aec005be071518ac236abafce5)
+2026-12-27T18:33:27.6611005Z Download action repository 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3' (SHA:3a2844b7e9c422d3c10d287c895573f7108da1b3)
+2026-12-27T18:33:28.2524219Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-27T18:33:28.4218655Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-27T18:33:28.7464139Z Complete job name: activation
+2026-12-27T18:33:28.8537371Z ##[group]Run github/gh-aw-actions/setup@77d9990c6365a3aec005be071518ac236abafce5
+2026-12-27T18:33:28.8538969Z with:
+2026-12-27T18:33:28.8539507Z   destination: /home/runner/work/_temp/gh-aw/actions
+2026-12-27T18:33:28.8540135Z   job-name: activation
+2026-12-27T18:33:28.8540622Z   safe-output-artifact-client: true
+2026-12-27T18:33:28.8541331Z env:
+2026-12-27T18:33:28.8541756Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:33:28.8542279Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:33:28.8542786Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:33:28.8543328Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:33:28.8544726Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:33:28.8546247Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:33:28.8546758Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:33:28.8547282Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:33:28.8547870Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:33:28.8548750Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:33:28.8549268Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T18:33:28.8549784Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:33:28.8550309Z   GH_AW_SETUP_WORKFLOW_NAME: daily-perf-improver
+2026-12-27T18:33:28.8551364Z   GH_AW_CURRENT_WORKFLOW_REF: PawarisMopha/GsfProxy/.github/workflows/daily-perf-improver.lock.yml@refs/heads/main
+2026-12-27T18:33:28.8552375Z   GH_AW_INFO_VERSION: 1.0.115
+2026-12-27T18:33:28.8552877Z   GH_AW_INFO_AWF_VERSION: v0.29.23
+2026-12-27T18:33:28.8553391Z   GH_AW_INFO_ENGINE_ID: copilot
+2026-12-27T18:33:28.8553892Z   GH_AW_SETUP_AW_CONTEXT: 
+2026-12-27T18:33:28.8554361Z ##[endgroup]
+2026-12-27T18:33:32.6473011Z Successfully copied 842 files to /home/runner/work/_temp/gh-aw/actions
+2026-12-27T18:33:32.6541921Z ##[group]Runtime TLS inventory (not a trust-store attestation)
+2026-12-27T18:33:33.1244072Z curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10
+2026-12-27T18:33:34.1414588Z Node v24.24.0; OpenSSL 3.5.10
+2026-12-27T18:33:34.1791704Z Go: unavailable; binary build-toolchain inspection unavailable
+2026-12-27T18:33:34.1795899Z Python/certifi: not inspected by shell setup; record each client's interpreter, TLS backend and selected CA bundle separately.
+2026-12-27T18:33:34.1807423Z Container, proxy and MCP trust stores require separate image/vendor evidence.
+2026-12-27T18:33:34.1812490Z Browser updates and successful HTTPS connections do not attest CA distrust.
+2026-12-27T18:33:34.1816062Z ##[endgroup]
+2026-12-27T18:33:34.7651120Z Successfully copied 152 mcp-scripts files to /home/runner/work/_temp/gh-aw/mcp-scripts
+2026-12-27T18:33:35.0660847Z Successfully copied 198 safe-outputs files to /home/runner/work/_temp/gh-aw/safeoutputs
+2026-12-27T18:33:35.1704957Z [info] [otlp] INPUT_TRACE_ID not set, a new trace ID will be generated
+2026-12-27T18:33:35.1717219Z [info] [otlp] no OTLP endpoints have usable credentials, skipping setup span
+2026-12-27T18:33:35.1755082Z [info] [otlp] resolved trace-id=671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:35.1762695Z [info] [otlp] trace-id=671000761f62078206a6f4086c7c6045 written to GITHUB_OUTPUT
+2026-12-27T18:33:35.1769094Z [info] [otlp] span-id=f405da866cefc0d9 written to GITHUB_OUTPUT
+2026-12-27T18:33:35.1775589Z [info] [otlp] GITHUB_AW_OTEL_TRACE_ID written to GITHUB_ENV
+2026-12-27T18:33:35.1782421Z [info] [otlp] GITHUB_AW_OTEL_PARENT_SPAN_ID written to GITHUB_ENV
+2026-12-27T18:33:35.1787745Z [info] [otlp] GITHUB_AW_OTEL_JOB_START_MS written to GITHUB_ENV
+2026-12-27T18:33:35.2197808Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/mask_otlp_headers.sh"
+2026-12-27T18:33:35.2200571Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/mask_otlp_headers.sh"[0m
+2026-12-27T18:33:35.2213098Z shell: /usr/bin/bash -e {0}
+2026-12-27T18:33:35.2214249Z env:
+2026-12-27T18:33:35.2215143Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:33:35.2216334Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:33:35.2217484Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:33:35.2219145Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:33:35.2222862Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:33:35.2226458Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:33:35.2227617Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:33:35.2229567Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:33:35.2231791Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:33:35.2233643Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:33:35.2235732Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T18:33:35.2237189Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:33:35.2240028Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T18:33:35.2243107Z   GITHUB_AW_OTEL_TRACE_ID: 671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:35.2245390Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f405da866cefc0d9
+2026-12-27T18:33:35.2246840Z   GITHUB_AW_OTEL_JOB_START_MS: 1798396415179
+2026-12-27T18:33:35.2248903Z ##[endgroup]
+2026-12-27T18:33:35.2558351Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/resolve_model_routing.sh"
+2026-12-27T18:33:35.2561267Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/resolve_model_routing.sh"[0m
+2026-12-27T18:33:35.2579261Z shell: /usr/bin/bash -e {0}
+2026-12-27T18:33:35.2581595Z env:
+2026-12-27T18:33:35.2582697Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:33:35.2585190Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:33:35.2586316Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:33:35.2588624Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:33:35.2592905Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:33:35.2598198Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:33:35.2599332Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:33:35.2601045Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:33:35.2602235Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:33:35.2604199Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:33:35.2605303Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T18:33:35.2606985Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:33:35.2608831Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T18:33:35.2611483Z   GITHUB_AW_OTEL_TRACE_ID: 671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:35.2613633Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f405da866cefc0d9
+2026-12-27T18:33:35.2615067Z   GITHUB_AW_OTEL_JOB_START_MS: 1798396415179
+2026-12-27T18:33:35.2616971Z   GH_AW_MODEL_ROUTING: true
+2026-12-27T18:33:35.2618269Z   GH_AW_MODEL_AGENT_OVERRIDE: false
+2026-12-27T18:33:35.2620085Z   GH_AW_DEFAULT_MODEL_OVERRIDE: false
+2026-12-27T18:33:35.2621463Z   GH_AW_MODEL_AGENT_VARIABLE: GH_AW_MODEL_AGENT_COPILOT
+2026-12-27T18:33:35.2623654Z   GH_AW_DEFAULT_MODEL_VARIABLE: GH_AW_DEFAULT_MODEL_COPILOT
+2026-12-27T18:33:35.2633951Z   GH_AW_MODEL_ROUTING_GOAL: cost
+2026-12-27T18:33:35.2635194Z   GH_AW_MODEL_ROUTING_MODE: auto
+2026-12-27T18:33:35.2638223Z ##[endgroup]
+2026-12-27T18:33:35.2727441Z Model routing enabled: goal cost, mode auto
+2026-12-27T18:33:35.3230242Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T18:33:35.3231918Z with:
+2026-12-27T18:33:35.3236813Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'generate_aw_info.cjs'));
+await main(core, context);
+
+2026-12-27T18:33:35.3251097Z   github-token: ***
+2026-12-27T18:33:35.3251995Z   debug: false
+2026-12-27T18:33:35.3252894Z   user-agent: actions/github-script
+2026-12-27T18:33:35.3254006Z   result-encoding: json
+2026-12-27T18:33:35.3254901Z   retries: 0
+2026-12-27T18:33:35.3255834Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T18:33:35.3257033Z env:
+2026-12-27T18:33:35.3257827Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:33:35.3259117Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:33:35.3260210Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:33:35.3261304Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:33:35.3264530Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:33:35.3267675Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:33:35.3276028Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:33:35.3277191Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:33:35.3278609Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:33:35.3280226Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:33:35.3281302Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T18:33:35.3282361Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:33:35.3283846Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T18:33:35.3285713Z   GITHUB_AW_OTEL_TRACE_ID: 671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:35.3287145Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f405da866cefc0d9
+2026-12-27T18:33:35.3288639Z   GITHUB_AW_OTEL_JOB_START_MS: 1798396415179
+2026-12-27T18:33:35.3289818Z   GH_AW_INFO_ENGINE_ID: copilot
+2026-12-27T18:33:35.3290899Z   GH_AW_INFO_ENGINE_NAME: GitHub Copilot CLI
+2026-12-27T18:33:35.3292065Z   GH_AW_INFO_MODEL: auto
+2026-12-27T18:33:35.3293018Z   GH_AW_INFO_VERSION: 1.0.115
+2026-12-27T18:33:35.3294038Z   GH_AW_INFO_AGENT_VERSION: 1.0.115
+2026-12-27T18:33:35.3295123Z   GH_AW_INFO_CLI_VERSION: v1.4.8
+2026-12-27T18:33:35.3296279Z   GH_AW_INFO_WORKFLOW_NAME: daily-perf-improver
+2026-12-27T18:33:35.3298608Z   GH_AW_INFO_WORKFLOW_ID: PawarisMopha/GsfProxy/.github/workflows/daily-perf-improver.lock.yml@refs/heads/main
+2026-12-27T18:33:35.3301275Z   GH_AW_INFO_WORKFLOW_SHA: 9f5d80bde1e494f870f6062914be7e713acd05d5
+2026-12-27T18:33:35.3302722Z   GH_AW_INFO_EXPERIMENTAL: false
+2026-12-27T18:33:35.3303853Z   GH_AW_INFO_SUPPORTS_TOOLS_ALLOWLIST: true
+2026-12-27T18:33:35.3305017Z   GH_AW_INFO_STAGED: false
+2026-12-27T18:33:35.3306043Z   GH_AW_INFO_ALLOWED_DOMAINS: ["defaults"]
+2026-12-27T18:33:35.3307310Z   GH_AW_INFO_FIREWALL_ENABLED: true
+2026-12-27T18:33:35.3308652Z   GH_AW_INFO_AWF_VERSION: v0.29.23
+2026-12-27T18:33:35.3309729Z   GH_AW_INFO_AWMG_VERSION: 
+2026-12-27T18:33:35.3310729Z   GH_AW_INFO_FIREWALL_TYPE: squid
+2026-12-27T18:33:35.3311782Z   GH_AW_INFO_AGENT_RUNTIME: 
+2026-12-27T18:33:35.3312835Z   GH_AW_INFO_ENGINE_HARNESS: copilot-cli
+2026-12-27T18:33:35.3315244Z   GH_AW_INFO_MODEL_CONFIG: {"routing":{"enabled":true,"goal":"cost","mode":"auto"},"models":{"allowed":[],"blocked":[]},"max_ai_credits_source":"default"}
+2026-12-27T18:33:35.3317686Z   GH_AW_INFO_MAX_AI_CREDITS: 1000
+2026-12-27T18:33:35.3318904Z   GH_AW_COMPILED_STRICT: true
+2026-12-27T18:33:35.3319890Z ##[endgroup]
+2026-12-27T18:33:35.5861137Z Starting context variable validation...
+2026-12-27T18:33:35.5924088Z ✓ github.event.repository.id is valid: 1513645626
+2026-12-27T18:33:35.5925574Z ✓ github.event.sender.id is valid: 251288879
+2026-12-27T18:33:35.5927082Z Validated 2 context variables
+2026-12-27T18:33:35.5928568Z ✅ All context variables validated successfully
+2026-12-27T18:33:35.5930159Z Lockdown mode not explicitly enabled, skipping validation
+2026-12-27T18:33:35.5931533Z Repository visibility: unknown
+2026-12-27T18:33:35.5932589Z Compiled with strict mode: true
+2026-12-27T18:33:35.5933774Z Generated model overrides at: /tmp/gh-aw/models.json
+2026-12-27T18:33:35.5935299Z Generated aw_info.json at: /tmp/gh-aw/aw_info.json
+2026-12-27T18:33:35.5936612Z Generated workflow overview in step summary
+2026-12-27T18:33:35.6262746Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T18:33:35.6264377Z with:
+2026-12-27T18:33:35.6275476Z   github-token: ***
+2026-12-27T18:33:35.6280865Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'restore_aic_scan_cache.cjs'));
+await main();
+
+2026-12-27T18:33:35.6286632Z   debug: false
+2026-12-27T18:33:35.6287497Z   user-agent: actions/github-script
+2026-12-27T18:33:35.6289239Z   result-encoding: json
+2026-12-27T18:33:35.6290220Z   retries: 0
+2026-12-27T18:33:35.6291610Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T18:33:35.6292906Z env:
+2026-12-27T18:33:35.6293694Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:33:35.6295240Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:33:35.6296408Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:33:35.6298200Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:33:35.6301781Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:33:35.6305224Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:33:35.6306776Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:33:35.6307742Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:33:35.6309507Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:33:35.6310720Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:33:35.6312228Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T18:33:35.6313288Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:33:35.6315190Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T18:33:35.6316947Z   GITHUB_AW_OTEL_TRACE_ID: 671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:35.6318989Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f405da866cefc0d9
+2026-12-27T18:33:35.6320231Z   GITHUB_AW_OTEL_JOB_START_MS: 1798396415179
+2026-12-27T18:33:35.6322126Z   GH_AW_HAS_SLASH_COMMAND: false
+2026-12-27T18:33:35.6323158Z   GH_AW_HAS_LABEL_COMMAND: false
+2026-12-27T18:33:35.6324121Z ##[endgroup]
+2026-12-27T18:33:35.8429785Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T18:33:35.8431316Z with:
+2026-12-27T18:33:35.8440160Z   github-token: ***
+2026-12-27T18:33:35.8445008Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_daily_aic_workflow_guardrail.cjs'));
+await main();
+
+2026-12-27T18:33:35.8449962Z   debug: false
+2026-12-27T18:33:35.8450855Z   user-agent: actions/github-script
+2026-12-27T18:33:35.8451918Z   result-encoding: json
+2026-12-27T18:33:35.8452795Z   retries: 0
+2026-12-27T18:33:35.8453693Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T18:33:35.8454859Z env:
+2026-12-27T18:33:35.8455650Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:33:35.8456663Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:33:35.8459052Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:33:35.8460193Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:33:35.8464041Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:33:35.8467688Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:33:35.8469744Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:33:35.8470713Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:33:35.8472707Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:33:35.8474077Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:33:35.8475852Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T18:33:35.8476908Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:33:35.8479275Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T18:33:35.8481095Z   GITHUB_AW_OTEL_TRACE_ID: 671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:35.8483240Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f405da866cefc0d9
+2026-12-27T18:33:35.8484487Z   GITHUB_AW_OTEL_JOB_START_MS: 1798396415179
+2026-12-27T18:33:35.8486458Z   GH_AW_WORKFLOW_NAME: daily-perf-improver
+2026-12-27T18:33:35.8487618Z   GH_AW_WORKFLOW_ID: daily-perf-improver
+2026-12-27T18:33:35.8490194Z   GH_AW_RUN_URL: https://github.com/PawarisMopha/GsfProxy/actions/runs/52153102660
+2026-12-27T18:33:35.8492556Z   GH_AW_WORKFLOW_DISPATCH_AW_CONTEXT: 
+2026-12-27T18:33:35.8493672Z   GH_AW_HAS_SLASH_COMMAND: false
+2026-12-27T18:33:35.8494773Z   GH_AW_HAS_LABEL_COMMAND: false
+2026-12-27T18:33:35.8506559Z   GH_AW_GITHUB_TOKEN: ***
+2026-12-27T18:33:35.8508151Z   GH_AW_MAX_AI_CREDITS: 1000
+2026-12-27T18:33:35.8509699Z ##[endgroup]
+2026-12-27T18:33:36.0530680Z [daily-workflow-aic] Resolved daily AIC guardrail limits: {"dailyAICThreshold":5000,"perRunMaxAICredits":1000,"perRunFallbackAvailable":true}
+2026-12-27T18:33:36.0533624Z Skipping daily workflow AI Credits guardrail for manual or command-driven runs.
+2026-12-27T18:33:36.0688825Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-27T18:33:36.0690805Z with:
+2026-12-27T18:33:36.0691579Z   name: aic-usage-scan-v2
+2026-12-27T18:33:36.0693024Z   path: /tmp/gh-aw/agentic-workflow-usage-scan-v2.jsonl
+2026-12-27T18:33:36.0694280Z   overwrite: true
+2026-12-27T18:33:36.0695123Z   if-no-files-found: ignore
+2026-12-27T18:33:36.0696366Z   retention-days: 3
+2026-12-27T18:33:36.0697204Z   compression-level: 6
+2026-12-27T18:33:36.0698699Z   include-hidden-files: false
+2026-12-27T18:33:36.0699661Z   archive: true
+2026-12-27T18:33:36.0700421Z env:
+2026-12-27T18:33:36.0701489Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:33:36.0702508Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:33:36.0703465Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:33:36.0704797Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:33:36.0708482Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:33:36.0713365Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:33:36.0714434Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:33:36.0715475Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:33:36.0716543Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:33:36.0718117Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:33:36.0719132Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T18:33:36.0720136Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:33:36.0721504Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T18:33:36.0723162Z   GITHUB_AW_OTEL_TRACE_ID: 671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:36.0724488Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f405da866cefc0d9
+2026-12-27T18:33:36.0725695Z   GITHUB_AW_OTEL_JOB_START_MS: 1798396415179
+2026-12-27T18:33:36.0726725Z ##[endgroup]
+2026-12-27T18:33:36.2970327Z No files were found with the provided path: /tmp/gh-aw/agentic-workflow-usage-scan-v2.jsonl. No artifacts will be uploaded.
+2026-12-27T18:33:36.3273945Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/validate_multi_secret.sh" COPILOT_GITHUB_TOKEN 'GitHub Copilot CLI' https://github.github.com/gh-aw/reference/engines/#github-copilot-default
+2026-12-27T18:33:36.3295318Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/validate_multi_secret.sh" COPILOT_GITHUB_TOKEN 'GitHub Copilot CLI' https://github.github.com/gh-aw/reference/engines/#github-copilot-default[0m
+2026-12-27T18:33:36.3305781Z shell: /usr/bin/bash -e {0}
+2026-12-27T18:33:36.3307112Z env:
+2026-12-27T18:33:36.3311068Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:33:36.3312667Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:33:36.3313666Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:33:36.3315141Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:33:36.3318240Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:33:36.3321150Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:33:36.3322103Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:33:36.3323018Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:33:36.3324037Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:33:36.3325172Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:33:36.3326147Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T18:33:36.3327114Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:33:36.3328629Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T18:33:36.3330271Z   GITHUB_AW_OTEL_TRACE_ID: 671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:36.3331546Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f405da866cefc0d9
+2026-12-27T18:33:36.3332724Z   GITHUB_AW_OTEL_JOB_START_MS: 1798396415179
+2026-12-27T18:33:36.3334284Z   COPILOT_GITHUB_TOKEN: ***
+2026-12-27T18:33:36.3335174Z ##[endgroup]
+2026-12-27T18:33:36.3391572Z Error: COPILOT_GITHUB_TOKEN is a classic Personal Access Token (ghp_...)
+2026-12-27T18:33:36.3395809Z Classic PATs are not supported for GitHub Copilot.
+2026-12-27T18:33:36.3409841Z Please create a fine-grained PAT (github_pat_...) at: https://github.com/settings/personal-access-tokens/new
+2026-12-27T18:33:36.3430270Z ##[error]Process completed with exit code 1.
+2026-12-27T18:33:36.3873807Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T18:33:36.3875237Z with:
+2026-12-27T18:33:36.3879475Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'skill_inventory.cjs'));
+await main();
+
+2026-12-27T18:33:36.3891461Z   github-token: ***
+2026-12-27T18:33:36.3892259Z   debug: false
+2026-12-27T18:33:36.3893068Z   user-agent: actions/github-script
+2026-12-27T18:33:36.3894286Z   result-encoding: json
+2026-12-27T18:33:36.3895118Z   retries: 0
+2026-12-27T18:33:36.3895976Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T18:33:36.3897045Z env:
+2026-12-27T18:33:36.3897789Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:33:36.3899204Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:33:36.3900214Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:33:36.3901204Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:33:36.3904365Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:33:36.3907073Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:33:36.3908171Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:33:36.3909082Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:33:36.3910082Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:33:36.3911206Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:33:36.3912187Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T18:33:36.3913167Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:33:36.3914495Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T18:33:36.3916255Z   GITHUB_AW_OTEL_TRACE_ID: 671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:36.3917533Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f405da866cefc0d9
+2026-12-27T18:33:36.3918863Z   GITHUB_AW_OTEL_JOB_START_MS: 1798396415179
+2026-12-27T18:33:36.3919924Z   GH_AW_SKILL_DIR: .github/skills
+2026-12-27T18:33:36.3920842Z ##[endgroup]
+2026-12-27T18:33:36.5892952Z Inventoried 0 skills; 0 conflict(s)
+2026-12-27T18:33:36.6329429Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-27T18:33:36.6330959Z with:
+2026-12-27T18:33:36.6331677Z   name: info
+2026-12-27T18:33:36.6332460Z   path: /tmp/gh-aw/aw_info.json
+2026-12-27T18:33:36.6333416Z   if-no-files-found: ignore
+2026-12-27T18:33:36.6334294Z   retention-days: 0
+2026-12-27T18:33:36.6335098Z   compression-level: 6
+2026-12-27T18:33:36.6335967Z   overwrite: false
+2026-12-27T18:33:36.6336787Z   include-hidden-files: false
+2026-12-27T18:33:36.6337679Z   archive: true
+2026-12-27T18:33:36.6338708Z env:
+2026-12-27T18:33:36.6339553Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:33:36.6340513Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:33:36.6341456Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:33:36.6343429Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:33:36.6346252Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:33:36.6349453Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:33:36.6350393Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:33:36.6351349Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:33:36.6352367Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:33:36.6353496Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:33:36.6354428Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T18:33:36.6355407Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:33:36.6356705Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T18:33:36.6358525Z   GITHUB_AW_OTEL_TRACE_ID: 671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:36.6359788Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f405da866cefc0d9
+2026-12-27T18:33:36.6360948Z   GITHUB_AW_OTEL_JOB_START_MS: 1798396415179
+2026-12-27T18:33:36.6361954Z ##[endgroup]
+2026-12-27T18:33:36.9714174Z With the provided path, there will be 1 file uploaded
+2026-12-27T18:33:36.9736251Z Artifact name is valid!
+2026-12-27T18:33:36.9743359Z Root directory input is valid!
+2026-12-27T18:33:37.3189894Z Uploading artifact: info.zip
+2026-12-27T18:33:37.3354588Z Beginning upload of artifact content to blob storage
+2026-12-27T18:33:37.6684168Z Uploaded bytes 833
+2026-12-27T18:33:37.7348645Z Finished uploading artifact content to blob storage!
+2026-12-27T18:33:37.7356662Z SHA256 digest of uploaded artifact is f238809e9a52b5b842cc8cdeddf8d422a3f142ed211ad447bd4dc37a7a75c57c
+2026-12-27T18:33:37.7364160Z Finalizing artifact upload
+2026-12-27T18:33:38.2132762Z Artifact info successfully finalized. Artifact ID 17992979956
+2026-12-27T18:33:38.2141352Z Artifact info has been successfully uploaded! Final size is 833 bytes. Artifact ID is 17992979956
+2026-12-27T18:33:38.2159431Z Artifact download URL: https://github.com/PawarisMopha/GsfProxy/actions/runs/52153102660/artifacts/17992979956
+2026-12-27T18:33:38.2501925Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-27T18:33:38.2504890Z with:
+2026-12-27T18:33:38.2505687Z   name: activation
+2026-12-27T18:33:38.2507092Z   include-hidden-files: true
+2026-12-27T18:33:38.2513725Z   path: /tmp/gh-aw/aw_info.json
+/tmp/gh-aw/models.json
+/tmp/gh-aw/aw-prompts/prompt.txt
+/tmp/gh-aw/aw-prompts/system.txt
+/tmp/gh-aw/aw-prompts/user.txt
+/tmp/gh-aw/aw-prompts/prompt-template.txt
+/tmp/gh-aw/aw-prompts/prompt-import-tree.json
+/tmp/gh-aw/aw-prompts/prompt-literal-values.json
+/tmp/gh-aw/github_rate_limits.jsonl
+/tmp/gh-aw/base
+/tmp/gh-aw/.github/agents
+/tmp/gh-aw/.github/skills
+/tmp/gh-aw/skill_inventory.json
+
+2026-12-27T18:33:38.2521608Z   if-no-files-found: ignore
+2026-12-27T18:33:38.2522548Z   retention-days: 1
+2026-12-27T18:33:38.2523699Z   compression-level: 6
+2026-12-27T18:33:38.2524577Z   overwrite: false
+2026-12-27T18:33:38.2525644Z   archive: true
+2026-12-27T18:33:38.2526439Z env:
+2026-12-27T18:33:38.2528120Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T18:33:38.2529167Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T18:33:38.2530600Z   GH_AW_OTEL_METRICS: true
+2026-12-27T18:33:38.2531649Z   OTEL_SERVICE_NAME: gh-aw.daily-perf-improver
+2026-12-27T18:33:38.2535316Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=daily-perf-improver,gh-aw.repository=PawarisMopha/GsfProxy,gh-aw.run.id=52153102660,github.run_id=52153102660,gh-aw.engine.id=copilot
+2026-12-27T18:33:38.2538602Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T18:33:38.2540017Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T18:33:38.2541294Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T18:33:38.2542361Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T18:33:38.2543531Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T18:33:38.2544513Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T18:33:38.2546251Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T18:33:38.2547638Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T18:33:38.2550030Z   GITHUB_AW_OTEL_TRACE_ID: 671000761f62078206a6f4086c7c6045
+2026-12-27T18:33:38.2551836Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f405da866cefc0d9
+2026-12-27T18:33:38.2553046Z   GITHUB_AW_OTEL_JOB_START_MS: 1798396415179
+2026-12-27T18:33:38.2555031Z ##[endgroup]
+2026-12-27T18:33:39.3723780Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-27T18:33:39.3733515Z The least common ancestor is /tmp/gh-aw. This will be the root directory of the artifact
+2026-12-27T18:33:39.3735308Z With the provided path, there will be 3 files uploaded
+2026-12-27T18:33:39.3737104Z Artifact name is valid!
+2026-12-27T18:33:39.3738226Z Root directory input is valid!
+2026-12-27T18:33:39.3746868Z Uploading artifact: activation.zip
+2026-12-27T18:33:39.3748859Z Beginning upload of artifact content to blob storage
+2026-12-27T18:33:39.3751120Z Uploaded bytes 1110
+2026-12-27T18:33:39.3752135Z Finished uploading artifact content to blob storage!
+2026-12-27T18:33:39.3754073Z SHA256 digest of uploaded artifact is d48a916d251fc17404724aa565cd2bec3278c1d2b1dd0043f2b09cd7fd7ba38f
+2026-12-27T18:33:39.3755891Z Finalizing artifact upload
+2026-12-27T18:33:39.7645112Z Artifact activation successfully finalized. Artifact ID 17992643274
+2026-12-27T18:33:39.7647861Z Artifact activation has been successfully uploaded! Final size is 1110 bytes. Artifact ID is 17992643274
+2026-12-27T18:33:39.7655834Z Artifact download URL: https://github.com/PawarisMopha/GsfProxy/actions/runs/52153102660/artifacts/17992643274
+2026-12-27T18:33:39.7859475Z Post job cleanup.
+2026-12-27T18:33:39.8795373Z [info] [otlp] sending conclusion span "gh-aw.activation.conclusion" to configured endpoints
+2026-12-27T18:33:39.8930421Z [info] [otlp] conclusion span export attempted
+2026-12-27T18:33:39.8936224Z Warning: leaving shared /tmp/gh-aw untouched; per-invocation ownership cannot be established.
+2026-12-27T18:33:39.9239959Z Evaluate and set job outputs
+2026-12-27T18:33:39.9257189Z Set output 'aw_context'
+2026-12-27T18:33:39.9260299Z Set output 'daily_ai_credits_exceeded'
+2026-12-27T18:33:39.9262168Z Set output 'daily_ai_credits_guardrail_status'
+2026-12-27T18:33:39.9263630Z Set output 'engine_id'
+2026-12-27T18:33:39.9264885Z Set output 'lockdown_check_failed'
+2026-12-27T18:33:39.9266207Z Set output 'model'
+2026-12-27T18:33:39.9267384Z Set output 'model-routing'
+2026-12-27T18:33:39.9269051Z Set output 'oauth_token_check_failed'
+2026-12-27T18:33:39.9270473Z Set output 'secret_verification_result'
+2026-12-27T18:33:39.9271942Z Set output 'setup-parent-span-id'
+2026-12-27T18:33:39.9273316Z Set output 'setup-span-id'
+2026-12-27T18:33:39.9274678Z Set output 'setup-trace-id'
+2026-12-27T18:33:39.9276022Z Set output 'stale_lock_file_failed'
+2026-12-27T18:33:39.9278198Z Cleaning up orphan processes

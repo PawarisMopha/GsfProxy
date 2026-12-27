@@ -1,5 +1,0 @@
-{
-  "timestamp": "2026-12-27T17:55:29.292Z",
-  "phase": "startup",
-  "message": "Model routing failed (provider_auth_failed): Authentication failed for the selected provider: HTTP 401 — token expired or invalid"
-}

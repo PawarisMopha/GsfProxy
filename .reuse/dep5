@@ -3,3 +3,7 @@ Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Files: services-framework-proxy/src/main/res/mipmap-*/*.png
 Copyright: 2015 microG Project Team
 License: CC-BY-SA-4.0
+
+Files: .gitattributes .vscode/settings.json .github/aw/actions-lock.json .github/skills/agentic-workflows/SKILL.md .github/workflows/*.lock.yml .github/workflows/*.md .github/workflows/build-apk.yml
+Copyright: 2026 PawarisMopha
+License: CC0-1.0
